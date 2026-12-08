@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>Jackson Brooks — Resume</title>
+  <title>Résumé — Jackson Brooks Design</title>
+  <meta name="description" content="Résumé of Jackson Brooks, architecture student at California Baptist University." />
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <style>
@@ -126,6 +127,11 @@
     .skill-line strong { font-weight: 400; }
 
     /* ── PRINT ── */
+    .back-bar { max-width: 720px; margin: 0 auto; padding: 28px 60px 0; display: flex; justify-content: space-between; align-items: center; font-family: var(--sans); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; }
+    .back-bar a { color: var(--ink-60); text-decoration: none; }
+    .back-bar a:hover { color: var(--ink); }
+    .back-bar button { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink-60); background: none; border: 0.5px solid var(--ink-15); padding: 6px 12px; cursor: pointer; }
+    @media print { .back-bar { display: none !important; } }
     @media print {
       @page { size: 8.5in 11in; margin: 0; }
       body { background: #fff; }
@@ -138,8 +144,11 @@
       .skill-line { font-size: 13px; }
     }
   </style>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="https://jacksonbrooksdesign.com/images/poetry-perspective.jpg" />
 </head>
 <body>
+<div class="back-bar"><a href="../index.html">&larr; Jackson Brooks Design</a><button onclick="window.print()">Print / Save PDF</button></div>
 <div class="page">
 
   <!-- HEADER -->
@@ -165,7 +174,7 @@
       <div class="entry-role">B.Arch / M.Arch — Year 3 of 5 &nbsp;·&nbsp; GPA 3.7</div>
       <ul class="entry-bullets">
         <li>Focus: Regional vernacular architecture, classical tradition, and sacred geometry</li>
-        <li>Relevant coursework: Design Studio I &amp; II, Structures, Architectural History, Building Technology</li>
+        <li>Relevant coursework: Design Studio I, II &amp; III, Structures, Architectural History, Building Technology</li>
       </ul>
     </div>
 
@@ -215,7 +224,7 @@
       </div>
       <div class="entry-role">Golf Pro Shop Assistant</div>
       <ul class="entry-bullets">
-        <li>Provided service in a private club environment, developing professionalism and client relations skills</li>
+        <li>Served members and guests in the pro shop of a private club</li>
       </ul>
     </div>
 
@@ -233,7 +242,7 @@
       </div>
       <div class="entry-role">Project Manager · California Baptist University</div>
       <ul class="entry-bullets">
-        <li>Appointed by studio faculty to coordinate and lead the construction of the studio site model, directing a team of approximately 30 students through task delegation, workflow management, and final review preparation</li>
+        <li>Appointed by studio faculty to lead about 30 students in rebuilding the studio site model for the final review</li>
       </ul>
     </div>
 
@@ -276,7 +285,7 @@
   <div class="section">
     <div class="section-title">Skills</div>
     <div class="section-rule"></div>
-    <div class="skill-line"><strong>Software:</strong> SketchUp / Layout, Revit, Adobe Creative Cloud</div>
+    <div class="skill-line"><strong>Software:</strong> SketchUp / Layout, Revit, Adobe Creative Cloud, AI-assisted workflows (Claude)</div>
     <div class="skill-line"><strong>Craft:</strong> Timber framing, traditional mortise and tenon joinery, on-site frame assembly</div>
     <div class="skill-line"><strong>Drawing:</strong> Graphite pencil, pen, watercolor, freehand architectural illustration</div>
     <div class="skill-line"><strong>Language:</strong> English (native)</div>
@@ -287,29 +296,8 @@
     <div class="section-title">References</div>
     <div class="section-rule"></div>
 
-    <div class="entry">
-      <div class="entry-top">
-        <div class="entry-company">Tim Dennis</div>
-        <div class="entry-date">(615) 489-3334</div>
-      </div>
-      <div class="entry-role">Homestead Timber Frames · Cookeville, TN</div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-top">
-        <div class="entry-company">Scott Yoder</div>
-        <div class="entry-date">(269) 832-6643</div>
-      </div>
-      <div class="entry-role">Yoder's Tree Service · Sarasota, FL</div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-top">
-        <div class="entry-company">Steven Nunez</div>
-        <div class="entry-date">(951) 970-0047</div>
-      </div>
-      <div class="entry-role">Whitman | Peterson · Westlake Village, CA</div>
-    </div>
+    <p class="skill-line">Available on request.</p>
+  </div>
 
   </div>
 

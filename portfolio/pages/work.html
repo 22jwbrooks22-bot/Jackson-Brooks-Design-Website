@@ -11,13 +11,14 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="../css/style.css" />
   <style>
-    #work-grid .work-card:nth-child(even) { border-right: none; }
-    #work-grid .work-card { border-bottom: 0.5px solid var(--ink-15); }
-    #work-grid .work-card:last-child { border-bottom: none; }
-    #work-grid .work-card:last-child:nth-child(odd) { border-right: 0.5px solid var(--ink-15); }
-    #work-grid .work-thumb { height: 320px; }
-    @media (max-width: 900px) { #work-grid { grid-template-columns: 1fr !important; } #work-grid .work-thumb { height: 240px; } }
+    .wk-head { margin-bottom: 20px; }
+    .wk-grid .work-card:last-child { border-right: none; }
+    .wk-grid .work-thumb { height: 280px; }
+    #personal-grid .work-thumb { height: 320px; }
+    @media (max-width: 900px) { .wk-grid { grid-template-columns: 1fr !important; } .wk-grid .work-card { border-right: none; border-bottom: 0.5px solid var(--ink-15); } .wk-grid .work-card:last-child { border-bottom: none; } .wk-grid .work-thumb { height: 240px !important; } }
   </style>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="https://jacksonbrooksdesign.com/images/lw-exterior.jpg" />
 </head>
 <body>
 
@@ -28,7 +29,7 @@
       <li><a href="about.html">About</a></li>
       <li><a href="blog.html">Writing</a></li>
       <li><a href="library.html">Library</a></li>
-      <li><a href="resume.html" target="_blank">Résumé</a></li>
+      <li><a href="resume.html">Résumé</a></li>
       <li><a href="contact.html" class="nav-contact-btn">Contact</a></li>
     </ul>
     <div class="nav-toggle"><span></span><span></span><span></span></div>
@@ -41,11 +42,12 @@
         <div style="max-width:540px; margin-bottom:60px;">
           <div class="label" style="margin-bottom:20px;">Work</div>
           <p style="font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:300; line-height:1.6; color:var(--ink-60);">
-            Selected projects from design studio and independent study.
+            Studio projects from California Baptist University, and personal work.
           </p>
         </div>
 
-        <div class="work-grid" id="work-grid" style="grid-template-columns:repeat(2,1fr);">
+        <div class="label wk-head">Studio Projects</div>
+        <div class="work-grid wk-grid" id="studio-grid" style="grid-template-columns:repeat(3,1fr);">
 
           <a href="project-live-work.html" class="work-card">
             <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
@@ -58,21 +60,7 @@
               <div class="work-arrow">→</div>
             </div>
           </a>
-
-
-          <a href="project-nm-earthen-house.html" class="work-card">
-            <div class="work-thumb" style="padding:44px 64px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
-              <img src="../images/thumb-nm-earthen.png?v=1" alt="The New Mexico Earthen House" style="width:100%; height:100%; object-fit:contain; display:block;" />
-            </div>
-            <div class="work-info">
-              <div class="work-year">2026</div>
-              <div class="work-title">The New Mexico Earthen House</div>
-              <div class="work-meta">Housing · Personal</div>
-              <div class="work-arrow">→</div>
-            </div>
-          </a>
-
-          <a href="project.html" class="work-card" data-cat="housing studio">
+          <a href="project-poetry-foundation.html" class="work-card" data-cat="housing studio">
             <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
               <img src="../images/thumb-poetry-foundation.png?v=2" alt="Poetry Foundation" style="width:100%; height:100%; object-fit:contain; display:block;" />
             </div>
@@ -83,10 +71,9 @@
               <div class="work-arrow">→</div>
             </div>
           </a>
-
           <a href="project-schindler.html" class="work-card" data-cat="public studio">
             <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
-              <img src="../images/thumb-schindler.png?v=1" alt="Schindler Addition" style="width:100%; height:100%; object-fit:contain; display:block;" />
+              <img src="../images/thumb-schindler.png?v=2" alt="Schindler Addition" style="width:100%; height:100%; object-fit:contain; display:block;" />
             </div>
             <div class="work-info">
               <div class="work-year">2025</div>
@@ -96,16 +83,35 @@
             </div>
           </a>
 
+        </div>
+
+        <div class="label wk-head" style="margin-top:72px;">Personal Projects</div>
+        <div class="work-grid wk-grid" id="personal-grid" style="grid-template-columns:repeat(2,1fr);">
+
+          <a href="project-nm-earthen-house.html" class="work-card">
+            <div class="work-thumb" style="padding:44px 64px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
+              <img src="../images/thumb-nm-earthen.png?v=3" alt="The New Mexico Earthen House" style="width:100%; height:100%; object-fit:contain; display:block;" />
+            </div>
+            <div class="work-info">
+              <div class="work-year">2026</div>
+              <div class="work-title">The New Mexico Earthen House</div>
+              <div class="work-meta">Housing · Personal</div>
+              <div class="work-arrow">→</div>
+            </div>
+          </a>
           <a href="project-sketching.html" class="work-card" data-cat="personal">
             <div class="work-thumb" style="padding:0; overflow:hidden; background:#EDE7DC; display:flex; align-items:flex-start; justify-content:center;">
-              <img src="../images/thumb-sketching.jpg?v=2" alt="Sketching & Art" style="width:100%; height:100%; object-fit:cover; object-position:center 15%; display:block;" />
+              <img src="../images/thumb-sketching.jpg?v=4" alt="Sketching & Art" style="width:100%; height:100%; object-fit:cover; object-position:center 15%; display:block;" />
             </div>
             <div class="work-info">
               <div class="work-year">Present</div>
               <div class="work-title">Sketching & Art</div>
-              <div class="work-meta">Personal</div>
+              <div class="work-meta">Ink · Pencil · Watercolor</div>
               <div class="work-arrow">→</div>
             </div>
+          </a>
+
+        </div>
           </a>
 
 

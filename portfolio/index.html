@@ -10,6 +10,8 @@
   <meta property="og:url" content="https://jacksonbrooksdesign.com" />
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="https://jacksonbrooksdesign.com/images/poetry-perspective.jpg" />
 </head>
 <body>
 
@@ -21,7 +23,7 @@
       <li><a href="pages/about.html">About</a></li>
       <li><a href="pages/blog.html">Writing</a></li>
       <li><a href="pages/library.html">Library</a></li>
-      <li><a href="pages/resume.html" target="_blank">Résumé</a></li>
+      <li><a href="pages/resume.html">Résumé</a></li>
       <li><a href="pages/contact.html" class="nav-contact-btn">Contact</a></li>
     </ul>
     <div class="nav-toggle" aria-label="Open menu">
@@ -46,9 +48,32 @@
           View Selected Work
         </a>
       </div>
-      <div class="hero-visual hero-photo">
-        <img src="images/poetry-perspective.jpg" alt="Poetry Foundation, exterior perspective" />
-        <div class="hero-caption">Poetry Foundation · Riverside, CA · 2026</div>
+      <div class="hero-visual hero-photo hero-slides" aria-roledescription="carousel" aria-label="Selected work">
+        <a class="hero-slide is-active" href="pages/project-poetry-foundation.html" aria-hidden="false" tabindex="0">
+          <img src="images/poetry-perspective.jpg" alt="Poetry Foundation" style="object-position:center 45%;" />
+          <span class="hero-caption">Poetry Foundation · Riverside, CA · 2026</span>
+        </a>
+        <a class="hero-slide" href="pages/project-live-work.html" aria-hidden="true" tabindex="-1">
+          <img src="images/lw-exterior.jpg" alt="Live-Work" style="object-position:center 40%;" />
+          <span class="hero-caption">Live-Work · New York · 2026</span>
+        </a>
+        <a class="hero-slide" href="pages/project-nm-earthen-house.html" aria-hidden="true" tabindex="-1">
+          <img src="images/nm4-r1-southwest.jpg" alt="New Mexico Earthen House" style="object-position:22% 60%;" loading="lazy" />
+          <span class="hero-caption">New Mexico Earthen House · Personal · 2026</span>
+        </a>
+        <a class="hero-slide" href="pages/project-live-work.html" aria-hidden="true" tabindex="-1">
+          <img src="images/lw-lobby.jpg" alt="Live-Work · Lobby" style="object-position:center 45%;" loading="lazy" />
+          <span class="hero-caption">Live-Work · Lobby · New York · 2026</span>
+        </a>
+        <a class="hero-slide" href="pages/project-schindler.html" aria-hidden="true" tabindex="-1">
+          <img src="images/schindler-model.jpg" alt="Schindler Addition · Model" style="object-position:center 50%;" loading="lazy" />
+          <span class="hero-caption">Schindler Addition · Model · Los Angeles · 2025</span>
+        </a>
+        <a class="hero-slide" href="pages/project-nm-earthen-house.html" aria-hidden="true" tabindex="-1">
+          <img src="images/nm2-r4-portal.jpg" alt="New Mexico Earthen House · Portal" style="object-position:center 50%;" loading="lazy" />
+          <span class="hero-caption">New Mexico Earthen House · Portal · Personal · 2026</span>
+        </a>
+        <div class="hero-dots"><button class="hero-dot is-active" aria-label="Show image 1"></button><button class="hero-dot" aria-label="Show image 2"></button><button class="hero-dot" aria-label="Show image 3"></button><button class="hero-dot" aria-label="Show image 4"></button><button class="hero-dot" aria-label="Show image 5"></button><button class="hero-dot" aria-label="Show image 6"></button></div>
       </div>
     </section>
 
@@ -56,7 +81,7 @@
     <section class="section">
       <div class="section-inner">
         <div class="label">Selected Work</div>
-        <div class="work-grid fade-in">
+        <div class="work-grid work-grid-4 fade-in">
 
           <a href="pages/project-live-work.html" class="work-card">
             <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
@@ -71,7 +96,7 @@
           </a>
 
 
-          <a href="pages/project.html" class="work-card">
+          <a href="pages/project-poetry-foundation.html" class="work-card">
             <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
               <img src="images/thumb-poetry-foundation.png?v=2" alt="Poetry Foundation" style="width:100%; height:100%; object-fit:contain; display:block;" />
             </div>
@@ -83,14 +108,26 @@
             </div>
           </a>
 
-          <a href="pages/project-sketching.html" class="work-card">
-            <div class="work-thumb" style="padding:0; overflow:hidden; background:#EDE7DC; display:flex; align-items:flex-start; justify-content:center;">
-              <img src="images/thumb-sketching.jpg?v=2" alt="Sketching & Art" style="width:100%; height:100%; object-fit:cover; object-position:center 15%; display:block;" />
+          <a href="pages/project-schindler.html" class="work-card" data-cat="public studio">
+            <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
+              <img src="images/thumb-schindler.png?v=2" alt="Schindler Addition" style="width:100%; height:100%; object-fit:contain; display:block;" />
             </div>
             <div class="work-info">
-              <div class="work-year">Present</div>
-              <div class="work-title">Sketching & Art</div>
-              <div class="work-meta">Personal</div>
+              <div class="work-year">2025</div>
+              <div class="work-title">Schindler Addition</div>
+              <div class="work-meta">Housing · Design Studio I</div>
+              <div class="work-arrow">→</div>
+            </div>
+          </a>
+
+          <a href="pages/project-nm-earthen-house.html" class="work-card">
+            <div class="work-thumb" style="padding:20px; overflow:hidden; background:#EDE7DC; display:flex; align-items:center; justify-content:center;">
+              <img src="images/thumb-nm-earthen.png?v=3" alt="The New Mexico Earthen House" style="width:100%; height:100%; object-fit:contain; display:block;" />
+            </div>
+            <div class="work-info">
+              <div class="work-year">2026</div>
+              <div class="work-title">The New Mexico Earthen House</div>
+              <div class="work-meta">Housing · Personal</div>
               <div class="work-arrow">→</div>
             </div>
           </a>
@@ -110,10 +147,10 @@
       <div class="section-inner">
         <div class="label">From the Sketchbook</div>
         <div class="sketch-strip fade-in">
-          <a href="pages/project-sketching.html"><img src="images/strip-sketch-1.jpg" alt="Sketch" loading="lazy" /></a>
-          <a href="pages/project-sketching.html"><img src="images/strip-sketch-2.jpg" alt="Sketch" loading="lazy" /></a>
-          <a href="pages/project-sketching.html"><img src="images/strip-sketch-3.jpg" alt="Sketch" loading="lazy" /></a>
-          <a href="pages/project-sketching.html"><img src="images/strip-sketch-4.jpg" alt="Sketch" loading="lazy" /></a>
+          <a href="pages/project-sketching.html"><img src="images/strip-sketch-1.jpg?v=2" alt="Doric Temple, ink" loading="lazy" /><span class="strip-cap">Doric Temple <em>Ink</em></span></a>
+          <a href="pages/project-sketching.html"><img src="images/strip-sketch-2.jpg?v=2" alt="Gothic Spire, ink" loading="lazy" /><span class="strip-cap">Gothic Spire <em>Ink</em></span></a>
+          <a href="pages/project-sketching.html"><img src="images/strip-sketch-3.jpg?v=2" alt="Waterfront Street, ink & watercolor" loading="lazy" /><span class="strip-cap">Waterfront Street <em>Ink & Watercolor</em></span></a>
+          <a href="pages/project-sketching.html"><img src="images/strip-sketch-4.jpg?v=2" alt="Carved Portal, ink" loading="lazy" /><span class="strip-cap">Carved Portal <em>Ink</em></span></a>
         </div>
         <div style="margin-top:28px; text-align:right;">
           <a href="pages/project-sketching.html" class="hero-cta" style="justify-content:flex-end;">
@@ -128,10 +165,7 @@
       <div class="about-col">
         <div class="label" style="margin-bottom:32px;">About</div>
         <p class="about-pull">
-          I believe architecture should be rooted in tradition, craft and community.
-        </p>
-        <p class="about-body">
-          Currently in my third year at California Baptist University. I focus on regional vernacular architecture and the classical tradition.
+          I am drawn to civic and sacred architecture, and to buildings that grow out of their communities.
         </p>
         <a href="pages/about.html" class="hero-cta" style="margin-top:36px; display:inline-flex;">
           <span class="hero-cta-line"></span> Full Profile
@@ -144,7 +178,7 @@
             <div class="blog-date">Jul 2026</div>
             <div class="blog-title-row">
               <h3>Christian Universities and the Abandonment of Sacred Form</h3>
-              <p class="blog-excerpt">Architecture programs at Protestant universities have, by their own admission, become disciples of modernist design philosophy.</p>
+              <p class="blog-excerpt">Architecture programs at Protestant universities have, by their own admission, become disciples of contemporary design philosophy.</p>
             </div>
           </a>
         </div>

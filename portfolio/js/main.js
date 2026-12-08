@@ -58,3 +58,19 @@ document.querySelectorAll('.fade-in').forEach(el => {
   el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
   observer.observe(el);
 });
+
+// Homepage hero slideshow
+(function(){
+  const root=document.querySelector('.hero-slides'); if(!root) return;
+  const slides=[...root.querySelectorAll('.hero-slide')], dots=[...root.querySelectorAll('.hero-dot')];
+  let i=0, timer=null; const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n){ slides[i].classList.remove('is-active'); slides[i].setAttribute('aria-hidden','true'); slides[i].tabIndex=-1; dots[i].classList.remove('is-active');
+    i=(n+slides.length)%slides.length; slides[i].classList.add('is-active'); slides[i].setAttribute('aria-hidden','false'); slides[i].tabIndex=0; dots[i].classList.add('is-active');
+    const nx=slides[(i+1)%slides.length].querySelector('img'); if(nx) nx.loading='eager'; }
+  function start(){ if(!reduce){ stop(); timer=setInterval(()=>show(i+1),5500);} }
+  function stop(){ if(timer) clearInterval(timer); timer=null; }
+  dots.forEach((d,k)=>d.addEventListener('click',e=>{e.preventDefault(); show(k); start();}));
+  root.addEventListener('mouseenter',stop); root.addEventListener('mouseleave',start);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  start();
+})();
